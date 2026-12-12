@@ -166,6 +166,20 @@ def _print_menu() -> None:
     print("14. Exportar tabla a CSV")
     print("0. Salir")
 
+def _show_recent_results(teams: list[Team]) -> None:
+    """Muestra los resultados recientes registrados por equipo."""
+    print("\n=== RESULTADOS RECIENTES POR EQUIPO ===")
+    if not teams:
+        print("  No hay equipos disponibles.")
+        return
+    for team in teams:
+        print(f"\n{team.name}:")
+        if team.recent_results:
+            for line in team.recent_results:
+                print(f"  - {line}")
+        else:
+            print("  - Sin partidos registrados.")
+
 
 def run_app() -> None:
     teams = load_league() or create_sample_teams()

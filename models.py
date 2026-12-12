@@ -11,6 +11,11 @@ class Player:
 
 @dataclass
 class Team:
+    from dataclasses import dataclass, field
+
+
+@dataclass
+class Team:
     name: str
     attack: int
     defense: int
@@ -21,6 +26,7 @@ class Team:
     losses: int = 0
     goals_for: int = 0
     goals_against: int = 0
+    recent_results: list[str] = field(default_factory=list)
 
     @property
     def points(self) -> int:

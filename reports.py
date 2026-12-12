@@ -7,6 +7,13 @@ def print_team_detail(team: Team) -> None:
     avg_for = team.goals_for / team.played if team.played else 0.0
     avg_against = team.goals_against / team.played if team.played else 0.0
 
+    print("  Últimos resultados:")
+    if team.recent_results:
+        for item in team.recent_results:
+            print(f"    - {item}")
+    else:
+        print("    - Sin partidos jugados aún.")
+
     print(f"\n=== FICHA DE EQUIPO: {team.name} ===")
     print(f"  Valoración -> Ataque: {team.attack} | Defensa: {team.defense}")
     print(
