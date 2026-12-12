@@ -1,0 +1,164 @@
+{
+  "teams": [
+    {
+      "name": "Alajuela Norte FC",
+      "attack": 82,
+      "defense": 78,
+      "played": 20,
+      "wins": 10,
+      "draws": 8,
+      "losses": 2,
+      "goals_for": 42,
+      "goals_against": 26,
+      "players": [
+        {
+          "name": "Mateo Rojas",
+          "position": "DEL",
+          "rating": 84,
+          "goals": 24
+        },
+        {
+          "name": "Diego Solís",
+          "position": "MED",
+          "rating": 81,
+          "goals": 14
+        },
+        {
+          "name": "Kevin Mora",
+          "position": "DEF",
+          "rating": 79,
+          "goals": 4
+        },
+        {
+          "name": "Andrés Vega",
+          "position": "POR",
+          "rating": 78,
+          "goals": 0
+        }
+      ]
+    },
+    {
+      "name": "San Carlos Real",
+      "attack": 79,
+      "defense": 80,
+      "played": 20,
+      "wins": 6,
+      "draws": 10,
+      "losses": 4,
+      "goals_for": 23,
+      "goals_against": 20,
+      "players": [
+        {
+          "name": "Lucas Castro",
+          "position": "DEL",
+          "rating": 81,
+          "goals": 13
+        },
+        {
+          "name": "Sebastián Núñez",
+          "position": "MED",
+          "rating": 80,
+          "goals": 7
+        },
+        {
+          "name": "David Herrera",
+          "position": "DEF",
+          "rating": 81,
+          "goals": 3
+        },
+        {
+          "name": "Brayan Salas",
+          "position": "POR",
+          "rating": 79,
+          "goals": 0
+        }
+      ]
+    },
+    {
+      "name": "Cartago Atlético",
+      "attack": 77,
+      "defense": 76,
+      "played": 20,
+      "wins": 5,
+      "draws": 5,
+      "losses": 10,
+      "goals_for": 25,
+      "goals_against": 33,
+      "players": [
+        {
+          "name": "Gabriel Arias",
+          "position": "DEL",
+          "rating": 79,
+          "goals": 16
+        },
+        {
+          "name": "Tomás Vindas",
+          "position": "MED",
+          "rating": 77,
+          "goals": 6
+        },
+        {
+          "name": "Julián Quesada",
+          "position": "DEF",
+          "rating": 76,
+          "goals": 3
+        },
+        {
+          "name": "Esteban Alpízar",
+          "position": "POR",
+          "rating": 75,
+          "goals": 0
+        }
+      ]
+    },
+    {
+      "name": "Puntarenas Puerto",
+      "attack": 75,
+      "defense": 74,
+      "played": 20,
+      "wins": 6,
+      "draws": 5,
+      "losses": 9,
+      "goals_for": 30,
+      "goals_against": 36,
+      "players": [
+        {
+          "name": "Samuel Brenes",
+          "position": "DEL",
+          "rating": 78,
+          "goals": 20
+        },
+        {
+          "name": "Isaac Navarro",
+          "position": "MED",
+          "rating": 75,
+          "goals": 8
+        },
+        {
+          "name": "Rolando Mena",
+          "position": "DEF",
+          "rating": 74,
+          "goals": 2
+        },
+        {
+          "name": "Kendall Cruz",
+          "position": "POR",
+          "rating": 73,
+          "goals": 0
+        }
+      ]
+    },
+    {
+      "name": "LDA",
+      "attack": 78,
+      "defense": 76,
+      "played": 20,
+      "wins": 6,
+      "draws": 6,
+      "losses": 8,
+      "goals_for": 28,
+      "goals_against": 33,
+      "players": []
+    }
+  ]
+}
